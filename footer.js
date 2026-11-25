@@ -6,7 +6,7 @@ const preFooter = document.createElement('footer');
 preFooter.innerHTML = `<div style="height: 50px;"></div>`;
 newFooter.innerHTML = `
 <p>
-    <p style = "padding-left: 15px"><small> Website Last Updated: November 14, 2026 </small></p>
+    <p style = "padding-left: 15px"><small> Website Last Updated: November 25, 2026 </small></p>
 </p>
 `;
 
